@@ -1,0 +1,24 @@
+#include<stdio.h>
+int main(){
+    char a;
+	int choice=1;
+	printf("press enter to start");
+	while(choice!=0){
+		
+		char c;
+		while((c=getchar())!='\n');
+		printf("please put in\n");
+		scanf("%c",&a);
+	    printf("%d\n",a);
+	    printf("press 1 to continue;press 0 to end\n");
+	    scanf("%d",&choice);
+		if(choice==1){
+			printf("we will continue\n");
+		}
+		
+	}
+	printf("end");
+	
+	return 0;
+	
+}
